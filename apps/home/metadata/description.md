@@ -1,6 +1,6 @@
 # Home
 
-**Neu in 0.70.0:** Lampe und Rollo halten und schieben, Außen im Fuß des Plans, ein Finger schiebt den Garten; Roborock schickt Codes nur noch auf Wunsch, Home Connect meldet jedes Ende.
+**Neu in 0.71.0:** Der Lüfter am Plan schaltet mit einem Tipp, der Regler fährt beim Schieben mit dem Finger mit, das Zahnrad öffnet gleich die Einstellungen.
 
 The hub of the Home apps (iPhone, Apple Watch, Android, Wear OS, desktop) and the web app it serves
 at its own address. It talks to the devices in the home network, Shellys first, keeps rooms, people
