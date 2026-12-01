@@ -1,6 +1,6 @@
 # Home
 
-**Neu in 0.71.0:** Der Lüfter am Plan schaltet mit einem Tipp, der Regler fährt beim Schieben mit dem Finger mit, das Zahnrad öffnet gleich die Einstellungen.
+**Neu in 0.72.0:** Der Plan-Editor ändert sofort und speichert im Hintergrund, jede Wand lässt sich bearbeiten, und die Zeichnung des Architekten wird zu Wänden, die sich bewegen lassen.
 
 The hub of the Home apps (iPhone, Apple Watch, Android, Wear OS, desktop) and the web app it serves
 at its own address. It talks to the devices in the home network, Shellys first, keeps rooms, people
