@@ -1,6 +1,6 @@
 # Home
 
-**Neu in 0.73.0:** Bearbeiten › Plan ist ein Plan ohne Betriebsarten: erst auswählen, dann ändern; breit mit Werkzeugleiste und Inspektor, auf dem Handy mit vier Knöpfen und einem Blatt „Hinzufügen“; die Kamera bleibt, wo sie war.
+**Neu in 0.74.0:** Der Plan-Editor biegt Wände, nimmt Längen und Winkel nach Zahl, rastet an dem, was da ist, und misst; ein Gerät ist leichter zu treffen, eine Lampe kann mehrere Leuchtpunkte haben.
 
 The hub of the Home apps (iPhone, Apple Watch, Android, Wear OS, desktop) and the web app it serves
 at its own address. It talks to the devices in the home network, Shellys first, keeps rooms, people
