@@ -53,6 +53,18 @@
         {
           "key": "FAMILY_MONITOR_CANDIDATE",
           "value": "${FAMILY_MONITOR_CANDIDATE}"
+        },
+        {
+          "key": "FAMILY_CAMD",
+          "value": "http://family-camd:8250"
+        },
+        {
+          "key": "FAMILY_CAMD_TOKEN",
+          "value": "${FAMILY_CAMD_TOKEN}"
+        },
+        {
+          "key": "FAMILY_CAMERAS_SUBNET",
+          "value": "${FAMILY_CAMERAS_SUBNET}"
         }
       ],
       "volumes": [
@@ -62,7 +74,8 @@
         }
       ],
       "dependsOn": [
-        "family-monitor"
+        "family-monitor",
+        "family-camd"
       ]
     },
     {
@@ -91,6 +104,46 @@
         {
           "hostPath": "${APP_DATA_DIR}/monitor",
           "containerPath": "/config"
+        }
+      ]
+    },
+    {
+      "name": "family-camd",
+      "image": "ghcr.io/geymayer-apps/camd:0.2.0",
+      "environment": [
+        {
+          "key": "CAMD_TOKEN",
+          "value": "${FAMILY_CAMD_TOKEN}"
+        },
+        {
+          "key": "CAMD_SUBNETS",
+          "value": "${FAMILY_CAMERAS_SUBNET}"
+        }
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/camd",
+          "containerPath": "/data"
+        }
+      ],
+      "dependsOn": {
+        "family-camd-init": {
+          "condition": "service_completed_successfully"
+        }
+      }
+    },
+    {
+      "name": "family-camd-init",
+      "image": "busybox:1.37",
+      "command": [
+        "sh",
+        "-c",
+        "chown -R 65532:65532 /data && chmod 700 /data"
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/camd",
+          "containerPath": "/data"
         }
       ]
     }
