@@ -126,26 +126,7 @@
           "containerPath": "/data"
         }
       ],
-      "dependsOn": {
-        "family-camd-init": {
-          "condition": "service_completed_successfully"
-        }
-      }
-    },
-    {
-      "name": "family-camd-init",
-      "image": "busybox:1.37",
-      "command": [
-        "sh",
-        "-c",
-        "chown -R 65532:65532 /data && chmod 700 /data"
-      ],
-      "volumes": [
-        {
-          "hostPath": "${APP_DATA_DIR}/camd",
-          "containerPath": "/data"
-        }
-      ]
+      "user": "0:0"
     }
   ],
   "schemaVersion": 2,
